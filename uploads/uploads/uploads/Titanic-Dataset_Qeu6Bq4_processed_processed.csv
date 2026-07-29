@@ -1,0 +1,578 @@
+PassengerId,Survived,Pclass,Name,Age,SibSp,Parch,Ticket,Fare,Cabin,Sex_female,Sex_male,Sex_nan,Embarked_C,Embarked_Q,Embarked_S,Embarked_nan
+1,0,3,"Braund, Mr. Owen Harris",22.0,1,0,A/5 21171,7.25,,False,True,False,False,False,True,False
+3,1,3,"Heikkinen, Miss. Laina",26.0,0,0,STON/O2. 3101282,7.925,,True,False,False,False,False,True,False
+4,1,1,"Futrelle, Mrs. Jacques Heath (Lily May Peel)",35.0,1,0,113803,53.1,C123,True,False,False,False,False,True,False
+5,0,3,"Allen, Mr. William Henry",35.0,0,0,373450,8.05,,False,True,False,False,False,True,False
+6,0,3,"Moran, Mr. James",29.69911764705882,0,0,330877,8.4583,,False,True,False,False,True,False,False
+7,0,1,"McCarthy, Mr. Timothy J",54.0,0,0,17463,51.8625,E46,False,True,False,False,False,True,False
+10,1,2,"Nasser, Mrs. Nicholas (Adele Achem)",14.0,1,0,237736,30.0708,,True,False,False,True,False,False,False
+13,0,3,"Saundercock, Mr. William Henry",20.0,0,0,A/5. 2151,8.05,,False,True,False,False,False,True,False
+15,0,3,"Vestrom, Miss. Hulda Amanda Adolfina",14.0,0,0,350406,7.8542,,True,False,False,False,False,True,False
+18,1,2,"Williams, Mr. Charles Eugene",29.69911764705882,0,0,244373,13.0,,False,True,False,False,False,True,False
+19,0,3,"Vander Planke, Mrs. Julius (Emelia Maria Vandemoortele)",31.0,1,0,345763,18.0,,True,False,False,False,False,True,False
+20,1,3,"Masselmani, Mrs. Fatima",29.69911764705882,0,0,2649,7.225,,True,False,False,True,False,False,False
+21,0,2,"Fynney, Mr. Joseph J",35.0,0,0,239865,26.0,,False,True,False,False,False,True,False
+22,1,2,"Beesley, Mr. Lawrence",34.0,0,0,248698,13.0,D56,False,True,False,False,False,True,False
+23,1,3,"McGowan, Miss. Anna ""Annie""",15.0,0,0,330923,8.0292,,True,False,False,False,True,False,False
+24,1,1,"Sloper, Mr. William Thompson",28.0,0,0,113788,35.5,A6,False,True,False,False,False,True,False
+27,0,3,"Emir, Mr. Farred Chehab",29.69911764705882,0,0,2631,7.225,,False,True,False,True,False,False,False
+29,1,3,"O'Dwyer, Miss. Ellen ""Nellie""",29.69911764705882,0,0,330959,7.8792,,True,False,False,False,True,False,False
+30,0,3,"Todoroff, Mr. Lalio",29.69911764705882,0,0,349216,7.8958,,False,True,False,False,False,True,False
+31,0,1,"Uruchurtu, Don. Manuel E",40.0,0,0,PC 17601,27.7208,,False,True,False,True,False,False,False
+33,1,3,"Glynn, Miss. Mary Agatha",29.69911764705882,0,0,335677,7.75,,True,False,False,False,True,False,False
+36,0,1,"Holverson, Mr. Alexander Oskar",42.0,1,0,113789,52.0,,False,True,False,False,False,True,False
+37,1,3,"Mamee, Mr. Hanna",29.69911764705882,0,0,2677,7.2292,,False,True,False,True,False,False,False
+38,0,3,"Cann, Mr. Ernest Charles",21.0,0,0,A./5. 2152,8.05,,False,True,False,False,False,True,False
+39,0,3,"Vander Planke, Miss. Augusta Maria",18.0,2,0,345764,18.0,,True,False,False,False,False,True,False
+40,1,3,"Nicola-Yarred, Miss. Jamila",14.0,1,0,2651,11.2417,,True,False,False,True,False,False,False
+41,0,3,"Ahlin, Mrs. Johan (Johanna Persdotter Larsson)",40.0,1,0,7546,9.475,,True,False,False,False,False,True,False
+42,0,2,"Turpin, Mrs. William John Robert (Dorothy Ann Wonnacott)",27.0,1,0,11668,21.0,,True,False,False,False,False,True,False
+43,0,3,"Kraeff, Mr. Theodor",29.69911764705882,0,0,349253,7.8958,,False,True,False,True,False,False,False
+45,1,3,"Devaney, Miss. Margaret Delia",19.0,0,0,330958,7.8792,,True,False,False,False,True,False,False
+46,0,3,"Rogers, Mr. William John",29.69911764705882,0,0,S.C./A.4. 23567,8.05,,False,True,False,False,False,True,False
+47,0,3,"Lennon, Mr. Denis",29.69911764705882,1,0,370371,15.5,,False,True,False,False,True,False,False
+48,1,3,"O'Driscoll, Miss. Bridget",29.69911764705882,0,0,14311,7.75,,True,False,False,False,True,False,False
+49,0,3,"Samaan, Mr. Youssef",29.69911764705882,2,0,2662,21.6792,,False,True,False,True,False,False,False
+50,0,3,"Arnold-Franchi, Mrs. Josef (Josefine Franchi)",18.0,1,0,349237,17.8,,True,False,False,False,False,True,False
+52,0,3,"Nosworthy, Mr. Richard Cater",21.0,0,0,A/4. 39886,7.8,,False,True,False,False,False,True,False
+54,1,2,"Faunthorpe, Mrs. Lizzie (Elizabeth Anne Wilkinson)",29.0,1,0,2926,26.0,,True,False,False,False,False,True,False
+56,1,1,"Woolner, Mr. Hugh",29.69911764705882,0,0,19947,35.5,C52,False,True,False,False,False,True,False
+57,1,2,"Rugg, Miss. Emily",21.0,0,0,C.A. 31026,10.5,,True,False,False,False,False,True,False
+58,0,3,"Novel, Mr. Mansouer",28.5,0,0,2697,7.2292,,False,True,False,True,False,False,False
+61,0,3,"Sirayanian, Mr. Orsen",22.0,0,0,2669,7.2292,,False,True,False,True,False,False,False
+65,0,1,"Stewart, Mr. Albert A",29.69911764705882,0,0,PC 17605,27.7208,,False,True,False,True,False,False,False
+67,1,2,"Nye, Mrs. (Elizabeth Ramell)",29.0,0,0,C.A. 29395,10.5,F33,True,False,False,False,False,True,False
+68,0,3,"Crease, Mr. Ernest James",19.0,0,0,S.P. 3464,8.1583,,False,True,False,False,False,True,False
+70,0,3,"Kink, Mr. Vincenz",26.0,2,0,315151,8.6625,,False,True,False,False,False,True,False
+71,0,2,"Jenkin, Mr. Stephen Curnow",32.0,0,0,C.A. 33111,10.5,,False,True,False,False,False,True,False
+74,0,3,"Chronopoulos, Mr. Apostolos",26.0,1,0,2680,14.4542,,False,True,False,True,False,False,False
+75,1,3,"Bing, Mr. Lee",32.0,0,0,1601,56.4958,,False,True,False,False,False,True,False
+76,0,3,"Moen, Mr. Sigurd Hansen",25.0,0,0,348123,7.65,F G73,False,True,False,False,False,True,False
+77,0,3,"Staneff, Mr. Ivan",29.69911764705882,0,0,349208,7.8958,,False,True,False,False,False,True,False
+78,0,3,"Moutal, Mr. Rahamin Haim",29.69911764705882,0,0,374746,8.05,,False,True,False,False,False,True,False
+80,1,3,"Dowdell, Miss. Elizabeth",30.0,0,0,364516,12.475,,True,False,False,False,False,True,False
+81,0,3,"Waelens, Mr. Achille",22.0,0,0,345767,9.0,,False,True,False,False,False,True,False
+82,1,3,"Sheerlinck, Mr. Jan Baptist",29.0,0,0,345779,9.5,,False,True,False,False,False,True,False
+83,1,3,"McDermott, Miss. Brigdet Delia",29.69911764705882,0,0,330932,7.7875,,True,False,False,False,True,False,False
+84,0,1,"Carrau, Mr. Francisco M",28.0,0,0,113059,47.1,,False,True,False,False,False,True,False
+85,1,2,"Ilett, Miss. Bertha",17.0,0,0,SO/C 14885,10.5,,True,False,False,False,False,True,False
+88,0,3,"Slocovski, Mr. Selman Francis",29.69911764705882,0,0,SOTON/OQ 392086,8.05,,False,True,False,False,False,True,False
+90,0,3,"Celotti, Mr. Francesco",24.0,0,0,343275,8.05,,False,True,False,False,False,True,False
+91,0,3,"Christmann, Mr. Emil",29.0,0,0,343276,8.05,,False,True,False,False,False,True,False
+92,0,3,"Andreasson, Mr. Paul Edvin",20.0,0,0,347466,7.8542,,False,True,False,False,False,True,False
+93,0,1,"Chaffee, Mr. Herbert Fuller",46.0,1,0,W.E.P. 5734,61.175,E31,False,True,False,False,False,True,False
+96,0,3,"Shorney, Mr. Charles Joseph",29.69911764705882,0,0,374910,8.05,,False,True,False,False,False,True,False
+100,0,2,"Kantor, Mr. Sinai",34.0,1,0,244367,26.0,,False,True,False,False,False,True,False
+101,0,3,"Petranec, Miss. Matilda",28.0,0,0,349245,7.8958,,True,False,False,False,False,True,False
+102,0,3,"Petroff, Mr. Pastcho (""Pentcho"")",29.69911764705882,0,0,349215,7.8958,,False,True,False,False,False,True,False
+104,0,3,"Johansson, Mr. Gustaf Joel",33.0,0,0,7540,8.6542,,False,True,False,False,False,True,False
+105,0,3,"Gustafsson, Mr. Anders Vilhelm",37.0,2,0,3101276,7.925,,False,True,False,False,False,True,False
+106,0,3,"Mionoff, Mr. Stoytcho",28.0,0,0,349207,7.8958,,False,True,False,False,False,True,False
+107,1,3,"Salkjelsvik, Miss. Anna Kristine",21.0,0,0,343120,7.65,,True,False,False,False,False,True,False
+108,1,3,"Moss, Mr. Albert Johan",29.69911764705882,0,0,312991,7.775,,False,True,False,False,False,True,False
+109,0,3,"Rekic, Mr. Tido",38.0,0,0,349249,7.8958,,False,True,False,False,False,True,False
+110,1,3,"Moran, Miss. Bertha",29.69911764705882,1,0,371110,24.15,,True,False,False,False,True,False,False
+111,0,1,"Porter, Mr. Walter Chamberlain",47.0,0,0,110465,52.0,C110,False,True,False,False,False,True,False
+112,0,3,"Zabour, Miss. Hileni",14.5,1,0,2665,14.4542,,True,False,False,True,False,False,False
+113,0,3,"Barton, Mr. David John",22.0,0,0,324669,8.05,,False,True,False,False,False,True,False
+114,0,3,"Jussila, Miss. Katriina",20.0,1,0,4136,9.825,,True,False,False,False,False,True,False
+115,0,3,"Attalah, Miss. Malake",17.0,0,0,2627,14.4583,,True,False,False,True,False,False,False
+116,0,3,"Pekoniemi, Mr. Edvard",21.0,0,0,STON/O 2. 3101294,7.925,,False,True,False,False,False,True,False
+118,0,2,"Turpin, Mr. William John Robert",29.0,1,0,11668,21.0,,False,True,False,False,False,True,False
+122,0,3,"Moore, Mr. Leonard Charles",29.69911764705882,0,0,A4. 54510,8.05,,False,True,False,False,False,True,False
+123,0,2,"Nasser, Mr. Nicholas",32.5,1,0,237736,30.0708,,False,True,False,True,False,False,False
+124,1,2,"Webber, Miss. Susan",32.5,0,0,27267,13.0,E101,True,False,False,False,False,True,False
+126,1,3,"Nicola-Yarred, Master. Elias",12.0,1,0,2651,11.2417,,False,True,False,True,False,False,False
+127,0,3,"McMahon, Mr. Martin",29.69911764705882,0,0,370372,7.75,,False,True,False,False,True,False,False
+128,1,3,"Madsen, Mr. Fridtjof Arne",24.0,0,0,C 17369,7.1417,,False,True,False,False,False,True,False
+130,0,3,"Ekstrom, Mr. Johan",45.0,0,0,347061,6.975,,False,True,False,False,False,True,False
+131,0,3,"Drazenoic, Mr. Jozef",33.0,0,0,349241,7.8958,,False,True,False,True,False,False,False
+132,0,3,"Coelho, Mr. Domingos Fernandeo",20.0,0,0,SOTON/O.Q. 3101307,7.05,,False,True,False,False,False,True,False
+133,0,3,"Robins, Mrs. Alexander A (Grace Charity Laury)",47.0,1,0,A/5. 3337,14.5,,True,False,False,False,False,True,False
+134,1,2,"Weisz, Mrs. Leopold (Mathilde Francoise Pede)",29.0,1,0,228414,26.0,,True,False,False,False,False,True,False
+135,0,2,"Sobey, Mr. Samuel James Hayden",25.0,0,0,C.A. 29178,13.0,,False,True,False,False,False,True,False
+136,0,2,"Richard, Mr. Emile",23.0,0,0,SC/PARIS 2133,15.0458,,False,True,False,True,False,False,False
+138,0,1,"Futrelle, Mr. Jacques Heath",37.0,1,0,113803,53.1,C123,False,True,False,False,False,True,False
+139,0,3,"Osen, Mr. Olaf Elon",16.0,0,0,7534,9.2167,,False,True,False,False,False,True,False
+142,1,3,"Nysten, Miss. Anna Sofia",22.0,0,0,347081,7.75,,True,False,False,False,False,True,False
+143,1,3,"Hakkarainen, Mrs. Pekka Pietari (Elin Matilda Dolck)",24.0,1,0,STON/O2. 3101279,15.85,,True,False,False,False,False,True,False
+144,0,3,"Burke, Mr. Jeremiah",19.0,0,0,365222,6.75,,False,True,False,False,True,False,False
+145,0,2,"Andrew, Mr. Edgardo Samuel",18.0,0,0,231945,11.5,,False,True,False,False,False,True,False
+147,1,3,"Andersson, Mr. August Edvard (""Wennerstrom"")",27.0,0,0,350043,7.7958,,False,True,False,False,False,True,False
+150,0,2,"Byles, Rev. Thomas Roussel Davids",42.0,0,0,244310,13.0,,False,True,False,False,False,True,False
+151,0,2,"Bateman, Rev. Robert James",51.0,0,0,S.O.P. 1166,12.525,,False,True,False,False,False,True,False
+155,0,3,"Olsen, Mr. Ole Martin",29.69911764705882,0,0,Fa 265302,7.3125,,False,True,False,False,False,True,False
+157,1,3,"Gilnagh, Miss. Katherine ""Katie""",16.0,0,0,35851,7.7333,,True,False,False,False,True,False,False
+158,0,3,"Corn, Mr. Harry",30.0,0,0,SOTON/OQ 392090,8.05,,False,True,False,False,False,True,False
+159,0,3,"Smiljanic, Mr. Mile",29.69911764705882,0,0,315037,8.6625,,False,True,False,False,False,True,False
+162,1,2,"Watt, Mrs. James (Elizabeth ""Bessie"" Inglis Milne)",40.0,0,0,C.A. 33595,15.75,,True,False,False,False,False,True,False
+163,0,3,"Bengtsson, Mr. John Viktor",26.0,0,0,347068,7.775,,False,True,False,False,False,True,False
+164,0,3,"Calic, Mr. Jovo",17.0,0,0,315093,8.6625,,False,True,False,False,False,True,False
+169,0,1,"Baumann, Mr. John D",29.69911764705882,0,0,PC 17318,25.925,,False,True,False,False,False,True,False
+170,0,3,"Ling, Mr. Lee",28.0,0,0,1601,56.4958,,False,True,False,False,False,True,False
+174,0,3,"Sivola, Mr. Antti Wilhelm",21.0,0,0,STON/O 2. 3101280,7.925,,False,True,False,False,False,True,False
+178,0,1,"Isham, Miss. Ann Elizabeth",50.0,0,0,PC 17595,28.7125,C49,True,False,False,True,False,False,False
+179,0,2,"Hale, Mr. Reginald",30.0,0,0,250653,13.0,,False,True,False,False,False,True,False
+180,0,3,"Leonard, Mr. Lionel",36.0,0,0,LINE,0.0,,False,True,False,False,False,True,False
+182,0,2,"Pernot, Mr. Rene",29.69911764705882,0,0,SC/PARIS 2131,15.05,,False,True,False,True,False,False,False
+186,0,1,"Rood, Mr. Hugh Roscoe",29.69911764705882,0,0,113767,50.0,A32,False,True,False,False,False,True,False
+187,1,3,"O'Brien, Mrs. Thomas (Johanna ""Hannah"" Godfrey)",29.69911764705882,1,0,370365,15.5,,True,False,False,False,True,False,False
+188,1,1,"Romaine, Mr. Charles Hallace (""Mr C Rolmane"")",45.0,0,0,111428,26.55,,False,True,False,False,False,True,False
+190,0,3,"Turcin, Mr. Stjepan",36.0,0,0,349247,7.8958,,False,True,False,False,False,True,False
+191,1,2,"Pinsky, Mrs. (Rosa)",32.0,0,0,234604,13.0,,True,False,False,False,False,True,False
+192,0,2,"Carbines, Mr. William",19.0,0,0,28424,13.0,,False,True,False,False,False,True,False
+193,1,3,"Andersen-Jensen, Miss. Carla Christine Nielsine",19.0,1,0,350046,7.8542,,True,False,False,False,False,True,False
+195,1,1,"Brown, Mrs. James Joseph (Margaret Tobin)",44.0,0,0,PC 17610,27.7208,B4,True,False,False,True,False,False,False
+197,0,3,"Mernagh, Mr. Robert",29.69911764705882,0,0,368703,7.75,,False,True,False,False,True,False,False
+199,1,3,"Madigan, Miss. Margaret ""Maggie""",29.69911764705882,0,0,370370,7.75,,True,False,False,False,True,False,False
+200,0,2,"Yrois, Miss. Henriette (""Mrs Harbeck"")",24.0,0,0,248747,13.0,,True,False,False,False,False,True,False
+201,0,3,"Vande Walle, Mr. Nestor Cyriel",28.0,0,0,345770,9.5,,False,True,False,False,False,True,False
+203,0,3,"Johanson, Mr. Jakob Alfred",34.0,0,0,3101264,6.4958,,False,True,False,False,False,True,False
+204,0,3,"Youseff, Mr. Gerious",45.5,0,0,2628,7.225,,False,True,False,True,False,False,False
+205,1,3,"Cohen, Mr. Gurshon ""Gus""",18.0,0,0,A/5 3540,8.05,,False,True,False,False,False,True,False
+207,0,3,"Backstrom, Mr. Karl Alfred",32.0,1,0,3101278,15.85,,False,True,False,False,False,True,False
+208,1,3,"Albimona, Mr. Nassef Cassem",26.0,0,0,2699,18.7875,,False,True,False,True,False,False,False
+209,1,3,"Carr, Miss. Helen ""Ellen""",16.0,0,0,367231,7.75,,True,False,False,False,True,False,False
+210,1,1,"Blank, Mr. Henry",40.0,0,0,112277,31.0,A31,False,True,False,True,False,False,False
+211,0,3,"Ali, Mr. Ahmed",24.0,0,0,SOTON/O.Q. 3101311,7.05,,False,True,False,False,False,True,False
+212,1,2,"Cameron, Miss. Clear Annie",35.0,0,0,F.C.C. 13528,21.0,,True,False,False,False,False,True,False
+213,0,3,"Perkin, Mr. John Henry",22.0,0,0,A/5 21174,7.25,,False,True,False,False,False,True,False
+214,0,2,"Givard, Mr. Hans Kristensen",30.0,0,0,250646,13.0,,False,True,False,False,False,True,False
+215,0,3,"Kiernan, Mr. Philip",29.69911764705882,1,0,367229,7.75,,False,True,False,False,True,False,False
+217,1,3,"Honkanen, Miss. Eliina",27.0,0,0,STON/O2. 3101283,7.925,,True,False,False,False,False,True,False
+218,0,2,"Jacobsohn, Mr. Sidney Samuel",42.0,1,0,243847,27.0,,False,True,False,False,False,True,False
+220,0,2,"Harris, Mr. Walter",30.0,0,0,W/C 14208,10.5,,False,True,False,False,False,True,False
+221,1,3,"Sunderland, Mr. Victor Francis",16.0,0,0,SOTON/OQ 392089,8.05,,False,True,False,False,False,True,False
+222,0,2,"Bracken, Mr. James H",27.0,0,0,220367,13.0,,False,True,False,False,False,True,False
+223,0,3,"Green, Mr. George Henry",51.0,0,0,21440,8.05,,False,True,False,False,False,True,False
+224,0,3,"Nenkoff, Mr. Christo",29.69911764705882,0,0,349234,7.8958,,False,True,False,False,False,True,False
+226,0,3,"Berglund, Mr. Karl Ivar Sven",22.0,0,0,PP 4348,9.35,,False,True,False,False,False,True,False
+227,1,2,"Mellors, Mr. William John",19.0,0,0,SW/PP 751,10.5,,False,True,False,False,False,True,False
+228,0,3,"Lovell, Mr. John Hall (""Henry"")",20.5,0,0,A/5 21173,7.25,,False,True,False,False,False,True,False
+229,0,2,"Fahlstrom, Mr. Arne Jonas",18.0,0,0,236171,13.0,,False,True,False,False,False,True,False
+232,0,3,"Larsson, Mr. Bengt Edvin",29.0,0,0,347067,7.775,,False,True,False,False,False,True,False
+235,0,2,"Leyson, Mr. Robert William Norman",24.0,0,0,C.A. 29566,10.5,,False,True,False,False,False,True,False
+236,0,3,"Harknett, Miss. Alice Phoebe",29.69911764705882,0,0,W./C. 6609,7.55,,True,False,False,False,False,True,False
+237,0,2,"Hold, Mr. Stephen",44.0,1,0,26707,26.0,,False,True,False,False,False,True,False
+239,0,2,"Pengelly, Mr. Frederick William",19.0,0,0,28665,10.5,,False,True,False,False,False,True,False
+240,0,2,"Hunt, Mr. George Henry",33.0,0,0,SCO/W 1585,12.275,,False,True,False,False,False,True,False
+241,0,3,"Zabour, Miss. Thamine",29.69911764705882,1,0,2665,14.4542,,True,False,False,True,False,False,False
+242,1,3,"Murphy, Miss. Katherine ""Kate""",29.69911764705882,1,0,367230,15.5,,True,False,False,False,True,False,False
+243,0,2,"Coleridge, Mr. Reginald Charles",29.0,0,0,W./C. 14263,10.5,,False,True,False,False,False,True,False
+244,0,3,"Maenpaa, Mr. Matti Alexanteri",22.0,0,0,STON/O 2. 3101275,7.125,,False,True,False,False,False,True,False
+245,0,3,"Attalah, Mr. Sleiman",30.0,0,0,2694,7.225,,False,True,False,True,False,False,False
+247,0,3,"Lindahl, Miss. Agda Thorilda Viktoria",25.0,0,0,347071,7.775,,True,False,False,False,False,True,False
+250,0,2,"Carter, Rev. Ernest Courtenay",54.0,1,0,244252,26.0,,False,True,False,False,False,True,False
+251,0,3,"Reed, Mr. James George",29.69911764705882,0,0,362316,7.25,,False,True,False,False,False,True,False
+254,0,3,"Lobb, Mr. William Arthur",30.0,1,0,A/5. 3336,16.1,,False,True,False,False,False,True,False
+261,0,3,"Smith, Mr. Thomas",29.69911764705882,0,0,384461,7.75,,False,True,False,False,True,False,False
+264,0,1,"Harrison, Mr. William",40.0,0,0,112059,0.0,B94,False,True,False,False,False,True,False
+265,0,3,"Henry, Miss. Delia",29.69911764705882,0,0,382649,7.75,,True,False,False,False,True,False,False
+266,0,2,"Reeves, Mr. David",36.0,0,0,C.A. 17248,10.5,,False,True,False,False,False,True,False
+268,1,3,"Persson, Mr. Ernst Ulrik",25.0,1,0,347083,7.775,,False,True,False,False,False,True,False
+271,0,1,"Cairns, Mr. Alexander",29.69911764705882,0,0,113798,31.0,,False,True,False,False,False,True,False
+272,1,3,"Tornquist, Mr. William Henry",25.0,0,0,LINE,0.0,,False,True,False,False,False,True,False
+275,1,3,"Healy, Miss. Hanora ""Nora""",29.69911764705882,0,0,370375,7.75,,True,False,False,False,True,False,False
+277,0,3,"Lindblom, Miss. Augusta Charlotta",45.0,0,0,347073,7.75,,True,False,False,False,False,True,False
+278,0,2,"Parkes, Mr. Francis ""Frank""",29.69911764705882,0,0,239853,0.0,,False,True,False,False,False,True,False
+282,0,3,"Olsson, Mr. Nils Johan Goransson",28.0,0,0,347464,7.8542,,False,True,False,False,False,True,False
+283,0,3,"de Pelsmaeker, Mr. Alfons",16.0,0,0,345778,9.5,,False,True,False,False,False,True,False
+284,1,3,"Dorking, Mr. Edward Arthur",19.0,0,0,A/5. 10482,8.05,,False,True,False,False,False,True,False
+285,0,1,"Smith, Mr. Richard William",29.69911764705882,0,0,113056,26.0,A19,False,True,False,False,False,True,False
+286,0,3,"Stankovic, Mr. Ivan",33.0,0,0,349239,8.6625,,False,True,False,True,False,False,False
+287,1,3,"de Mulder, Mr. Theodore",30.0,0,0,345774,9.5,,False,True,False,False,False,True,False
+288,0,3,"Naidenoff, Mr. Penko",22.0,0,0,349206,7.8958,,False,True,False,False,False,True,False
+289,1,2,"Hosono, Mr. Masabumi",42.0,0,0,237798,13.0,,False,True,False,False,False,True,False
+290,1,3,"Connolly, Miss. Kate",22.0,0,0,370373,7.75,,True,False,False,False,True,False,False
+293,0,2,"Levy, Mr. Rene Jacques",36.0,0,0,SC/Paris 2163,12.875,D,False,True,False,True,False,False,False
+294,0,3,"Haas, Miss. Aloisia",24.0,0,0,349236,8.85,,True,False,False,False,False,True,False
+295,0,3,"Mineff, Mr. Ivan",24.0,0,0,349233,7.8958,,False,True,False,False,False,True,False
+296,0,1,"Lewy, Mr. Ervin G",29.69911764705882,0,0,PC 17612,27.7208,,False,True,False,True,False,False,False
+297,0,3,"Hanna, Mr. Mansour",23.5,0,0,2693,7.2292,,False,True,False,True,False,False,False
+299,1,1,"Saalfeld, Mr. Adolphe",29.69911764705882,0,0,19988,30.5,C106,False,True,False,False,False,True,False
+301,1,3,"Kelly, Miss. Anna Katherine ""Annie Kate""",29.69911764705882,0,0,9234,7.75,,True,False,False,False,True,False,False
+302,1,3,"McCoy, Mr. Bernard",29.69911764705882,2,0,367226,23.25,,False,True,False,False,True,False,False
+303,0,3,"Johnson, Mr. William Cahoone Jr",19.0,0,0,LINE,0.0,,False,True,False,False,False,True,False
+304,1,2,"Keane, Miss. Nora A",29.69911764705882,0,0,226593,12.35,E101,True,False,False,False,True,False,False
+305,0,3,"Williams, Mr. Howard Hugh ""Harry""",29.69911764705882,0,0,A/5 2466,8.05,,False,True,False,False,False,True,False
+309,0,2,"Abelson, Mr. Samuel",30.0,1,0,P/PP 3381,24.0,,False,True,False,True,False,False,False
+310,1,1,"Francatelli, Miss. Laura Mabel",30.0,0,0,PC 17485,56.9292,E36,True,False,False,True,False,False,False
+314,0,3,"Hendekovic, Mr. Ignjac",28.0,0,0,349243,7.8958,,False,True,False,False,False,True,False
+316,1,3,"Nilsson, Miss. Helmina Josefina",26.0,0,0,347470,7.8542,,True,False,False,False,False,True,False
+317,1,2,"Kantor, Mrs. Sinai (Miriam Sternin)",24.0,1,0,244367,26.0,,True,False,False,False,False,True,False
+318,0,2,"Moraweck, Dr. Ernest",54.0,0,0,29011,14.0,,False,True,False,False,False,True,False
+321,0,3,"Dennis, Mr. Samuel",22.0,0,0,A/5 21172,7.25,,False,True,False,False,False,True,False
+322,0,3,"Danoff, Mr. Yoto",27.0,0,0,349219,7.8958,,False,True,False,False,False,True,False
+323,1,2,"Slayter, Miss. Hilda Mary",30.0,0,0,234818,12.35,,True,False,False,False,True,False,False
+328,1,2,"Ball, Mrs. (Ada E Hall)",36.0,0,0,28551,13.0,D,True,False,False,False,False,True,False
+331,1,3,"McCoy, Miss. Agnes",29.69911764705882,2,0,367226,23.25,,True,False,False,False,True,False,False
+332,0,1,"Partner, Mr. Austen",45.5,0,0,113043,28.5,C124,False,True,False,False,False,True,False
+334,0,3,"Vander Planke, Mr. Leo Edmondus",16.0,2,0,345764,18.0,,False,True,False,False,False,True,False
+336,0,3,"Denkoff, Mr. Mitto",29.69911764705882,0,0,349225,7.8958,,False,True,False,False,False,True,False
+339,1,3,"Dahl, Mr. Karl Edwart",45.0,0,0,7598,8.05,,False,True,False,False,False,True,False
+340,0,1,"Blackwell, Mr. Stephen Weart",45.0,0,0,113784,35.5,T,False,True,False,False,False,True,False
+343,0,2,"Collander, Mr. Erik Gustaf",28.0,0,0,248740,13.0,,False,True,False,False,False,True,False
+344,0,2,"Sedgwick, Mr. Charles Frederick Waddington",25.0,0,0,244361,13.0,,False,True,False,False,False,True,False
+345,0,2,"Fox, Mr. Stanley Hubert",36.0,0,0,229236,13.0,,False,True,False,False,False,True,False
+346,1,2,"Brown, Miss. Amelia ""Mildred""",24.0,0,0,248733,13.0,F33,True,False,False,False,False,True,False
+347,1,2,"Smith, Miss. Marion Elsie",40.0,0,0,31418,13.0,,True,False,False,False,False,True,False
+348,1,3,"Davison, Mrs. Thomas Henry (Mary E Finck)",29.69911764705882,1,0,386525,16.1,,True,False,False,False,False,True,False
+350,0,3,"Dimic, Mr. Jovan",42.0,0,0,315088,8.6625,,False,True,False,False,False,True,False
+351,0,3,"Odahl, Mr. Nils Martin",23.0,0,0,7267,9.225,,False,True,False,False,False,True,False
+352,0,1,"Williams-Lambert, Mr. Fletcher Fellows",29.69911764705882,0,0,113510,35.0,C128,False,True,False,False,False,True,False
+354,0,3,"Arnold-Franchi, Mr. Josef",25.0,1,0,349237,17.8,,False,True,False,False,False,True,False
+355,0,3,"Yousif, Mr. Wazli",29.69911764705882,0,0,2647,7.225,,False,True,False,True,False,False,False
+356,0,3,"Vanden Steen, Mr. Leo Peter",28.0,0,0,345783,9.5,,False,True,False,False,False,True,False
+358,0,2,"Funk, Miss. Annie Clemmer",38.0,0,0,237671,13.0,,True,False,False,False,False,True,False
+359,1,3,"McGovern, Miss. Mary",29.69911764705882,0,0,330931,7.8792,,True,False,False,False,True,False,False
+360,1,3,"Mockler, Miss. Helen Mary ""Ellie""",29.69911764705882,0,0,330980,7.8792,,True,False,False,False,True,False,False
+362,0,2,"del Carlo, Mr. Sebastiano",29.0,1,0,SC/PARIS 2167,27.7208,,False,True,False,True,False,False,False
+364,0,3,"Asim, Mr. Adola",35.0,0,0,SOTON/O.Q. 3101310,7.05,,False,True,False,False,False,True,False
+365,0,3,"O'Brien, Mr. Thomas",29.69911764705882,1,0,370365,15.5,,False,True,False,False,True,False,False
+366,0,3,"Adahl, Mr. Mauritz Nils Martin",30.0,0,0,C 7076,7.25,,False,True,False,False,False,True,False
+368,1,3,"Moussa, Mrs. (Mantoura Boulos)",29.69911764705882,0,0,2626,7.2292,,True,False,False,True,False,False,False
+369,1,3,"Jermyn, Miss. Annie",29.69911764705882,0,0,14313,7.75,,True,False,False,False,True,False,False
+371,1,1,"Harder, Mr. George Achilles",25.0,1,0,11765,55.4417,E50,False,True,False,True,False,False,False
+372,0,3,"Wiklund, Mr. Jakob Alfred",18.0,1,0,3101267,6.4958,,False,True,False,False,False,True,False
+373,0,3,"Beavan, Mr. William Thomas",19.0,0,0,323951,8.05,,False,True,False,False,False,True,False
+377,1,3,"Landergren, Miss. Aurora Adelia",22.0,0,0,C 7077,7.25,,True,False,False,False,False,True,False
+379,0,3,"Betros, Mr. Tannous",20.0,0,0,2648,4.0125,,False,True,False,True,False,False,False
+380,0,3,"Gustafsson, Mr. Karl Gideon",19.0,0,0,347069,7.775,,False,True,False,False,False,True,False
+383,0,3,"Tikkanen, Mr. Juho",32.0,0,0,STON/O 2. 3101293,7.925,,False,True,False,False,False,True,False
+384,1,1,"Holverson, Mrs. Alexander Oskar (Mary Aline Towner)",35.0,1,0,113789,52.0,,True,False,False,False,False,True,False
+385,0,3,"Plotcharsky, Mr. Vasil",29.69911764705882,0,0,349227,7.8958,,False,True,False,False,False,True,False
+388,1,2,"Buss, Miss. Kate",36.0,0,0,27849,13.0,,True,False,False,False,False,True,False
+389,0,3,"Sadlier, Mr. Matthew",29.69911764705882,0,0,367655,7.7292,,False,True,False,False,True,False,False
+390,1,2,"Lehmann, Miss. Bertha",17.0,0,0,SC 1748,12.0,,True,False,False,True,False,False,False
+392,1,3,"Jansson, Mr. Carl Olof",21.0,0,0,350034,7.7958,,False,True,False,False,False,True,False
+393,0,3,"Gustafsson, Mr. Johan Birger",28.0,2,0,3101277,7.925,,False,True,False,False,False,True,False
+396,0,3,"Johansson, Mr. Erik",22.0,0,0,350052,7.7958,,False,True,False,False,False,True,False
+397,0,3,"Olsson, Miss. Elina",31.0,0,0,350407,7.8542,,True,False,False,False,False,True,False
+398,0,2,"McKane, Mr. Peter David",46.0,0,0,28403,26.0,,False,True,False,False,False,True,False
+399,0,2,"Pain, Dr. Alfred",23.0,0,0,244278,10.5,,False,True,False,False,False,True,False
+400,1,2,"Trout, Mrs. William H (Jessie L)",28.0,0,0,240929,12.65,,True,False,False,False,False,True,False
+401,1,3,"Niskanen, Mr. Juha",39.0,0,0,STON/O 2. 3101289,7.925,,False,True,False,False,False,True,False
+402,0,3,"Adams, Mr. John",26.0,0,0,341826,8.05,,False,True,False,False,False,True,False
+403,0,3,"Jussila, Miss. Mari Aina",21.0,1,0,4137,9.825,,True,False,False,False,False,True,False
+404,0,3,"Hakkarainen, Mr. Pekka Pietari",28.0,1,0,STON/O2. 3101279,15.85,,False,True,False,False,False,True,False
+405,0,3,"Oreskovic, Miss. Marija",20.0,0,0,315096,8.6625,,True,False,False,False,False,True,False
+406,0,2,"Gale, Mr. Shadrach",34.0,1,0,28664,21.0,,False,True,False,False,False,True,False
+407,0,3,"Widegren, Mr. Carl/Charles Peter",51.0,0,0,347064,7.75,,False,True,False,False,False,True,False
+409,0,3,"Birkeland, Mr. Hans Martin Monsen",21.0,0,0,312992,7.775,,False,True,False,False,False,True,False
+411,0,3,"Sdycoff, Mr. Todor",29.69911764705882,0,0,349222,7.8958,,False,True,False,False,False,True,False
+412,0,3,"Hart, Mr. Henry",29.69911764705882,0,0,394140,6.8583,,False,True,False,False,True,False,False
+414,0,2,"Cunningham, Mr. Alfred Fleming",29.69911764705882,0,0,239853,0.0,,False,True,False,False,False,True,False
+415,1,3,"Sundman, Mr. Johan Julian",44.0,0,0,STON/O 2. 3101269,7.925,,False,True,False,False,False,True,False
+416,0,3,"Meek, Mrs. Thomas (Annie Louise Rowley)",29.69911764705882,0,0,343095,8.05,,True,False,False,False,False,True,False
+419,0,2,"Matthews, Mr. William John",30.0,0,0,28228,13.0,,False,True,False,False,False,True,False
+421,0,3,"Gheorgheff, Mr. Stanio",29.69911764705882,0,0,349254,7.8958,,False,True,False,True,False,False,False
+422,0,3,"Charters, Mr. David",21.0,0,0,A/5. 13032,7.7333,,False,True,False,False,True,False,False
+423,0,3,"Zimmerman, Mr. Leo",29.0,0,0,315082,7.875,,False,True,False,False,False,True,False
+426,0,3,"Wiseman, Mr. Phillippe",29.69911764705882,0,0,A/4. 34244,7.25,,False,True,False,False,False,True,False
+427,1,2,"Clarke, Mrs. Charles V (Ada Maria Winfield)",28.0,1,0,2003,26.0,,True,False,False,False,False,True,False
+428,1,2,"Phillips, Miss. Kate Florence (""Mrs Kate Louise Phillips Marshall"")",19.0,0,0,250655,26.0,,True,False,False,False,False,True,False
+429,0,3,"Flynn, Mr. James",29.69911764705882,0,0,364851,7.75,,False,True,False,False,True,False,False
+430,1,3,"Pickard, Mr. Berk (Berk Trembisky)",32.0,0,0,SOTON/O.Q. 392078,8.05,E10,False,True,False,False,False,True,False
+431,1,1,"Bjornstrom-Steffansson, Mr. Mauritz Hakan",28.0,0,0,110564,26.55,C52,False,True,False,False,False,True,False
+432,1,3,"Thorneycroft, Mrs. Percival (Florence Kate White)",29.69911764705882,1,0,376564,16.1,,True,False,False,False,False,True,False
+433,1,2,"Louch, Mrs. Charles Alexander (Alice Adelaide Slow)",42.0,1,0,SC/AH 3085,26.0,,True,False,False,False,False,True,False
+434,0,3,"Kallio, Mr. Nikolai Erland",17.0,0,0,STON/O 2. 3101274,7.125,,False,True,False,False,False,True,False
+435,0,1,"Silvey, Mr. William Baird",50.0,1,0,13507,55.9,E44,False,True,False,False,False,True,False
+440,0,2,"Kvillner, Mr. Johan Henrik Johannesson",31.0,0,0,C.A. 18723,10.5,,False,True,False,False,False,True,False
+442,0,3,"Hampe, Mr. Leon",20.0,0,0,345769,9.5,,False,True,False,False,False,True,False
+443,0,3,"Petterson, Mr. Johan Emil",25.0,1,0,347076,7.775,,False,True,False,False,False,True,False
+444,1,2,"Reynaldo, Ms. Encarnacion",28.0,0,0,230434,13.0,,True,False,False,False,False,True,False
+445,1,3,"Johannesen-Bratthammer, Mr. Bernt",29.69911764705882,0,0,65306,8.1125,,False,True,False,False,False,True,False
+448,1,1,"Seward, Mr. Frederic Kimber",34.0,0,0,113794,26.55,,False,True,False,False,False,True,False
+450,1,1,"Peuchen, Major. Arthur Godfrey",52.0,0,0,113786,30.5,C104,False,True,False,False,False,True,False
+452,0,3,"Hagland, Mr. Ingvald Olai Olsen",29.69911764705882,1,0,65303,19.9667,,False,True,False,False,False,True,False
+453,0,1,"Foreman, Mr. Benjamin Laventall",30.0,0,0,113051,27.75,C111,False,True,False,True,False,False,False
+455,0,3,"Peduzzi, Mr. Joseph",29.69911764705882,0,0,A/5 2817,8.05,,False,True,False,False,False,True,False
+456,1,3,"Jalsevac, Mr. Ivan",29.0,0,0,349240,7.8958,,False,True,False,True,False,False,False
+458,1,1,"Kenyon, Mrs. Frederick R (Marion)",29.69911764705882,1,0,17464,51.8625,D21,True,False,False,False,False,True,False
+459,1,2,"Toomey, Miss. Ellen",50.0,0,0,F.C.C. 13531,10.5,,True,False,False,False,False,True,False
+460,0,3,"O'Connor, Mr. Maurice",29.69911764705882,0,0,371060,7.75,,False,True,False,False,True,False,False
+461,1,1,"Anderson, Mr. Harry",48.0,0,0,19952,26.55,E12,False,True,False,False,False,True,False
+462,0,3,"Morley, Mr. William",34.0,0,0,364506,8.05,,False,True,False,False,False,True,False
+463,0,1,"Gee, Mr. Arthur H",47.0,0,0,111320,38.5,E63,False,True,False,False,False,True,False
+464,0,2,"Milling, Mr. Jacob Christian",48.0,0,0,234360,13.0,,False,True,False,False,False,True,False
+465,0,3,"Maisner, Mr. Simon",29.69911764705882,0,0,A/S 2816,8.05,,False,True,False,False,False,True,False
+466,0,3,"Goncalves, Mr. Manuel Estanslas",38.0,0,0,SOTON/O.Q. 3101306,7.05,,False,True,False,False,False,True,False
+467,0,2,"Campbell, Mr. William",29.69911764705882,0,0,239853,0.0,,False,True,False,False,False,True,False
+469,0,3,"Scanlan, Mr. James",29.69911764705882,0,0,36209,7.725,,False,True,False,False,True,False,False
+471,0,3,"Keefe, Mr. Arthur",29.69911764705882,0,0,323592,7.25,,False,True,False,False,False,True,False
+472,0,3,"Cacic, Mr. Luka",38.0,0,0,315089,8.6625,,False,True,False,False,False,True,False
+474,1,2,"Jerwan, Mrs. Amin S (Marie Marthe Thuillard)",23.0,0,0,SC/AH Basle 541,13.7917,D,True,False,False,True,False,False,False
+475,0,3,"Strandberg, Miss. Ida Sofia",22.0,0,0,7553,9.8375,,True,False,False,False,False,True,False
+476,0,1,"Clifford, Mr. George Quincy",29.69911764705882,0,0,110465,52.0,A14,False,True,False,False,False,True,False
+477,0,2,"Renouf, Mr. Peter Henry",34.0,1,0,31027,21.0,,False,True,False,False,False,True,False
+478,0,3,"Braund, Mr. Lewis Richard",29.0,1,0,3460,7.0458,,False,True,False,False,False,True,False
+479,0,3,"Karlsson, Mr. Nils August",22.0,0,0,350060,7.5208,,False,True,False,False,False,True,False
+482,0,2,"Frost, Mr. Anthony Wood ""Archie""",29.69911764705882,0,0,239854,0.0,,False,True,False,False,False,True,False
+483,0,3,"Rouse, Mr. Richard Henry",50.0,0,0,A/5 3594,8.05,,False,True,False,False,False,True,False
+489,0,3,"Somerton, Mr. Francis William",30.0,0,0,A.5. 18509,8.05,,False,True,False,False,False,True,False
+491,0,3,"Hagland, Mr. Konrad Mathias Reiersen",29.69911764705882,1,0,65304,19.9667,,False,True,False,False,False,True,False
+492,0,3,"Windelov, Mr. Einar",21.0,0,0,SOTON/OQ 3101317,7.25,,False,True,False,False,False,True,False
+495,0,3,"Stanley, Mr. Edward Roland",21.0,0,0,A/4 45380,8.05,,False,True,False,False,False,True,False
+496,0,3,"Yousseff, Mr. Gerious",29.69911764705882,0,0,2627,14.4583,,False,True,False,True,False,False,False
+498,0,3,"Shellard, Mr. Frederick William",29.69911764705882,0,0,C.A. 6212,15.1,,False,True,False,False,False,True,False
+500,0,3,"Svensson, Mr. Olof",24.0,0,0,350035,7.7958,,False,True,False,False,False,True,False
+501,0,3,"Calic, Mr. Petar",17.0,0,0,315086,8.6625,,False,True,False,False,False,True,False
+502,0,3,"Canavan, Miss. Mary",21.0,0,0,364846,7.75,,True,False,False,False,True,False,False
+503,0,3,"O'Sullivan, Miss. Bridget Mary",29.69911764705882,0,0,330909,7.6292,,True,False,False,False,True,False,False
+504,0,3,"Laitinen, Miss. Kristina Sofia",37.0,0,0,4135,9.5875,,True,False,False,False,False,True,False
+508,1,1,"Bradley, Mr. George (""George Arthur Brayton"")",29.69911764705882,0,0,111427,26.55,,False,True,False,False,False,True,False
+509,0,3,"Olsen, Mr. Henry Margido",28.0,0,0,C 4001,22.525,,False,True,False,False,False,True,False
+510,1,3,"Lang, Mr. Fang",26.0,0,0,1601,56.4958,,False,True,False,False,False,True,False
+511,1,3,"Daly, Mr. Eugene Patrick",29.0,0,0,382651,7.75,,False,True,False,False,True,False,False
+512,0,3,"Webber, Mr. James",29.69911764705882,0,0,SOTON/OQ 3101316,8.05,,False,True,False,False,False,True,False
+513,1,1,"McGough, Mr. James Robert",36.0,0,0,PC 17473,26.2875,E25,False,True,False,False,False,True,False
+514,1,1,"Rothschild, Mrs. Martin (Elizabeth L. Barrett)",54.0,1,0,PC 17603,59.4,,True,False,False,True,False,False,False
+515,0,3,"Coleff, Mr. Satio",24.0,0,0,349209,7.4958,,False,True,False,False,False,True,False
+516,0,1,"Walker, Mr. William Anderson",47.0,0,0,36967,34.0208,D46,False,True,False,False,False,True,False
+517,1,2,"Lemore, Mrs. (Amelia Milley)",34.0,0,0,C.A. 34260,10.5,F33,True,False,False,False,False,True,False
+518,0,3,"Ryan, Mr. Patrick",29.69911764705882,0,0,371110,24.15,,False,True,False,False,True,False,False
+519,1,2,"Angle, Mrs. William A (Florence ""Mary"" Agnes Hughes)",36.0,1,0,226875,26.0,,True,False,False,False,False,True,False
+520,0,3,"Pavlovic, Mr. Stefo",32.0,0,0,349242,7.8958,,False,True,False,False,False,True,False
+522,0,3,"Vovk, Mr. Janko",22.0,0,0,349252,7.8958,,False,True,False,False,False,True,False
+523,0,3,"Lahoud, Mr. Sarkis",29.69911764705882,0,0,2624,7.225,,False,True,False,True,False,False,False
+525,0,3,"Kassem, Mr. Fared",29.69911764705882,0,0,2700,7.2292,,False,True,False,True,False,False,False
+526,0,3,"Farrell, Mr. James",40.5,0,0,367232,7.75,,False,True,False,False,True,False,False
+527,1,2,"Ridsdale, Miss. Lucy",50.0,0,0,W./C. 14258,10.5,,True,False,False,False,False,True,False
+529,0,3,"Salonen, Mr. Johan Werner",39.0,0,0,3101296,7.925,,False,True,False,False,False,True,False
+532,0,3,"Toufik, Mr. Nakli",29.69911764705882,0,0,2641,7.2292,,False,True,False,True,False,False,False
+535,0,3,"Cacic, Miss. Marija",30.0,0,0,315084,8.6625,,True,False,False,False,False,True,False
+537,0,1,"Butt, Major. Archibald Willingham",45.0,0,0,113050,26.55,B38,False,True,False,False,False,True,False
+539,0,3,"Risien, Mr. Samuel Beard",29.69911764705882,0,0,364498,14.5,,False,True,False,False,False,True,False
+544,1,2,"Beane, Mr. Edward",32.0,1,0,2908,26.0,,False,True,False,False,False,True,False
+547,1,2,"Beane, Mrs. Edward (Ethel Clarke)",19.0,1,0,2908,26.0,,True,False,False,False,False,True,False
+548,1,2,"Padro y Manent, Mr. Julian",29.69911764705882,0,0,SC/PARIS 2146,13.8625,,False,True,False,True,False,False,False
+552,0,2,"Sharp, Mr. Percival James R",27.0,0,0,244358,26.0,,False,True,False,False,False,True,False
+553,0,3,"O'Brien, Mr. Timothy",29.69911764705882,0,0,330979,7.8292,,False,True,False,False,True,False,False
+554,1,3,"Leeni, Mr. Fahim (""Philip Zenni"")",22.0,0,0,2620,7.225,,False,True,False,True,False,False,False
+555,1,3,"Ohman, Miss. Velin",22.0,0,0,347085,7.775,,True,False,False,False,False,True,False
+557,1,1,"Duff Gordon, Lady. (Lucille Christiana Sutherland) (""Mrs Morgan"")",48.0,1,0,11755,39.6,A16,True,False,False,True,False,False,False
+560,1,3,"de Messemaeker, Mrs. Guillaume Joseph (Emma)",36.0,1,0,345572,17.4,,True,False,False,False,False,True,False
+561,0,3,"Morrow, Mr. Thomas Rowan",29.69911764705882,0,0,372622,7.75,,False,True,False,False,True,False,False
+562,0,3,"Sivic, Mr. Husein",40.0,0,0,349251,7.8958,,False,True,False,False,False,True,False
+563,0,2,"Norman, Mr. Robert Douglas",28.0,0,0,218629,13.5,,False,True,False,False,False,True,False
+564,0,3,"Simmons, Mr. John",29.69911764705882,0,0,SOTON/OQ 392082,8.05,,False,True,False,False,False,True,False
+565,0,3,"Meanwell, Miss. (Marion Ogden)",29.69911764705882,0,0,SOTON/O.Q. 392087,8.05,,True,False,False,False,False,True,False
+566,0,3,"Davies, Mr. Alfred J",24.0,2,0,A/4 48871,24.15,,False,True,False,False,False,True,False
+567,0,3,"Stoytcheff, Mr. Ilia",19.0,0,0,349205,7.8958,,False,True,False,False,False,True,False
+569,0,3,"Doharr, Mr. Tannous",29.69911764705882,0,0,2686,7.2292,,False,True,False,True,False,False,False
+570,1,3,"Jonsson, Mr. Carl",32.0,0,0,350417,7.8542,,False,True,False,False,False,True,False
+572,1,1,"Appleton, Mrs. Edward Dale (Charlotte Lamson)",53.0,2,0,11769,51.4792,C101,True,False,False,False,False,True,False
+573,1,1,"Flynn, Mr. John Irwin (""Irving"")",36.0,0,0,PC 17474,26.3875,E25,False,True,False,False,False,True,False
+574,1,3,"Kelly, Miss. Mary",29.69911764705882,0,0,14312,7.75,,True,False,False,False,True,False,False
+575,0,3,"Rush, Mr. Alfred George John",16.0,0,0,A/4. 20589,8.05,,False,True,False,False,False,True,False
+576,0,3,"Patchett, Mr. George",19.0,0,0,358585,14.5,,False,True,False,False,False,True,False
+577,1,2,"Garside, Miss. Ethel",34.0,0,0,243880,13.0,,True,False,False,False,False,True,False
+578,1,1,"Silvey, Mrs. William Baird (Alice Munger)",39.0,1,0,13507,55.9,E44,True,False,False,False,False,True,False
+579,0,3,"Caram, Mrs. Joseph (Maria Elias)",29.69911764705882,1,0,2689,14.4583,,True,False,False,True,False,False,False
+580,1,3,"Jussila, Mr. Eiriik",32.0,0,0,STON/O 2. 3101286,7.925,,False,True,False,False,False,True,False
+583,0,2,"Downton, Mr. William James",54.0,0,0,28403,26.0,,False,True,False,False,False,True,False
+584,0,1,"Ross, Mr. John Hugo",36.0,0,0,13049,40.125,A10,False,True,False,True,False,False,False
+585,0,3,"Paulner, Mr. Uscher",29.69911764705882,0,0,3411,8.7125,,False,True,False,True,False,False,False
+587,0,2,"Jarvis, Mr. John Denzil",47.0,0,0,237565,15.0,,False,True,False,False,False,True,False
+589,0,3,"Gilinski, Mr. Eliezer",22.0,0,0,14973,8.05,,False,True,False,False,False,True,False
+590,0,3,"Murdlin, Mr. Joseph",29.69911764705882,0,0,A./5. 3235,8.05,,False,True,False,False,False,True,False
+591,0,3,"Rintamaki, Mr. Matti",35.0,0,0,STON/O 2. 3101273,7.125,,False,True,False,False,False,True,False
+593,0,3,"Elsbury, Mr. William James",47.0,0,0,A/5 3902,7.25,,False,True,False,False,False,True,False
+595,0,2,"Chapman, Mr. John Henry",37.0,1,0,SC/AH 29037,26.0,,False,True,False,False,False,True,False
+597,1,2,"Leitch, Miss. Jessie Wills",29.69911764705882,0,0,248727,33.0,,True,False,False,False,False,True,False
+598,0,3,"Johnson, Mr. Alfred",49.0,0,0,LINE,0.0,,False,True,False,False,False,True,False
+599,0,3,"Boulos, Mr. Hanna",29.69911764705882,0,0,2664,7.225,,False,True,False,True,False,False,False
+600,1,1,"Duff Gordon, Sir. Cosmo Edmund (""Mr Morgan"")",49.0,1,0,PC 17485,56.9292,A20,False,True,False,True,False,False,False
+602,0,3,"Slabenoff, Mr. Petco",29.69911764705882,0,0,349214,7.8958,,False,True,False,False,False,True,False
+603,0,1,"Harrington, Mr. Charles H",29.69911764705882,0,0,113796,42.4,,False,True,False,False,False,True,False
+604,0,3,"Torber, Mr. Ernst William",44.0,0,0,364511,8.05,,False,True,False,False,False,True,False
+605,1,1,"Homer, Mr. Harry (""Mr E Haven"")",35.0,0,0,111426,26.55,,False,True,False,True,False,False,False
+606,0,3,"Lindell, Mr. Edvard Bengtsson",36.0,1,0,349910,15.55,,False,True,False,False,False,True,False
+607,0,3,"Karaic, Mr. Milan",30.0,0,0,349246,7.8958,,False,True,False,False,False,True,False
+608,1,1,"Daniel, Mr. Robert Williams",27.0,0,0,113804,30.5,,False,True,False,False,False,True,False
+612,0,3,"Jardin, Mr. Jose Neto",29.69911764705882,0,0,SOTON/O.Q. 3101305,7.05,,False,True,False,False,False,True,False
+613,1,3,"Murphy, Miss. Margaret Jane",29.69911764705882,1,0,367230,15.5,,True,False,False,False,True,False,False
+614,0,3,"Horgan, Mr. John",29.69911764705882,0,0,370377,7.75,,False,True,False,False,True,False,False
+615,0,3,"Brocklebank, Mr. William Alfred",35.0,0,0,364512,8.05,,False,True,False,False,False,True,False
+618,0,3,"Lobb, Mrs. William Arthur (Cordelia K Stanlick)",26.0,1,0,A/5. 3336,16.1,,True,False,False,False,False,True,False
+620,0,2,"Gavey, Mr. Lawrence",26.0,0,0,31028,10.5,,False,True,False,False,False,True,False
+621,0,3,"Yasbeck, Mr. Antoni",27.0,1,0,2659,14.4542,,False,True,False,True,False,False,False
+622,1,1,"Kimball, Mr. Edwin Nelson Jr",42.0,1,0,11753,52.5542,D19,False,True,False,False,False,True,False
+624,0,3,"Hansen, Mr. Henry Damsgaard",21.0,0,0,350029,7.8542,,False,True,False,False,False,True,False
+625,0,3,"Bowen, Mr. David John ""Dai""",21.0,0,0,54636,16.1,,False,True,False,False,False,True,False
+629,0,3,"Bostandyeff, Mr. Guentcho",26.0,0,0,349224,7.8958,,False,True,False,False,False,True,False
+630,0,3,"O'Connell, Mr. Patrick D",29.69911764705882,0,0,334912,7.7333,,False,True,False,False,True,False,False
+632,0,3,"Lundahl, Mr. Johan Svensson",51.0,0,0,347743,7.0542,,False,True,False,False,False,True,False
+633,1,1,"Stahelin-Maeglin, Dr. Max",32.0,0,0,13214,30.5,B50,False,True,False,True,False,False,False
+634,0,1,"Parr, Mr. William Henry Marsh",29.69911764705882,0,0,112052,0.0,,False,True,False,False,False,True,False
+636,1,2,"Davis, Miss. Mary",28.0,0,0,237668,13.0,,True,False,False,False,False,True,False
+637,0,3,"Leinonen, Mr. Antti Gustaf",32.0,0,0,STON/O 2. 3101292,7.925,,False,True,False,False,False,True,False
+640,0,3,"Thorneycroft, Mr. Percival",29.69911764705882,1,0,376564,16.1,,False,True,False,False,False,True,False
+641,0,3,"Jensen, Mr. Hans Peder",20.0,0,0,350050,7.8542,,False,True,False,False,False,True,False
+644,1,3,"Foo, Mr. Choong",29.69911764705882,0,0,1601,56.4958,,False,True,False,False,False,True,False
+647,0,3,"Cor, Mr. Liudevit",19.0,0,0,349231,7.8958,,False,True,False,False,False,True,False
+649,0,3,"Willey, Mr. Edward",29.69911764705882,0,0,S.O./P.P. 751,7.55,,False,True,False,False,False,True,False
+650,1,3,"Stanley, Miss. Amy Zillah Elsie",23.0,0,0,CA. 2314,7.55,,True,False,False,False,False,True,False
+651,0,3,"Mitkoff, Mr. Mito",29.69911764705882,0,0,349221,7.8958,,False,True,False,False,False,True,False
+653,0,3,"Kalvik, Mr. Johannes Halvorsen",21.0,0,0,8475,8.4333,,False,True,False,False,False,True,False
+654,1,3,"O'Leary, Miss. Hanora ""Norah""",29.69911764705882,0,0,330919,7.8292,,True,False,False,False,True,False,False
+655,0,3,"Hegarty, Miss. Hanora ""Nora""",18.0,0,0,365226,6.75,,True,False,False,False,True,False,False
+657,0,3,"Radeff, Mr. Alexander",29.69911764705882,0,0,349223,7.8958,,False,True,False,False,False,True,False
+659,0,2,"Eitemiller, Mr. George Floyd",23.0,0,0,29751,13.0,,False,True,False,False,False,True,False
+662,0,3,"Badt, Mr. Mohamed",40.0,0,0,2623,7.225,,False,True,False,True,False,False,False
+663,0,1,"Colley, Mr. Edward Pomeroy",47.0,0,0,5727,25.5875,E58,False,True,False,False,False,True,False
+664,0,3,"Coleff, Mr. Peju",36.0,0,0,349210,7.4958,,False,True,False,False,False,True,False
+665,1,3,"Lindqvist, Mr. Eino William",20.0,1,0,STON/O 2. 3101285,7.925,,False,True,False,False,False,True,False
+667,0,2,"Butler, Mr. Reginald Fenton",25.0,0,0,234686,13.0,,False,True,False,False,False,True,False
+668,0,3,"Rommetvedt, Mr. Knud Paust",29.69911764705882,0,0,312993,7.775,,False,True,False,False,False,True,False
+669,0,3,"Cook, Mr. Jacob",43.0,0,0,A/5 3536,8.05,,False,True,False,False,False,True,False
+670,1,1,"Taylor, Mrs. Elmer Zebley (Juliet Cummins Wright)",29.69911764705882,1,0,19996,52.0,C126,True,False,False,False,False,True,False
+672,0,1,"Davidson, Mr. Thornton",31.0,1,0,F.C. 12750,52.0,B71,False,True,False,False,False,True,False
+674,1,2,"Wilhelms, Mr. Charles",31.0,0,0,244270,13.0,,False,True,False,False,False,True,False
+675,0,2,"Watson, Mr. Ennis Hastings",29.69911764705882,0,0,239856,0.0,,False,True,False,False,False,True,False
+676,0,3,"Edvardsson, Mr. Gustaf Hjalmar",18.0,0,0,349912,7.775,,False,True,False,False,False,True,False
+677,0,3,"Sawyer, Mr. Frederick Charles",24.5,0,0,342826,8.05,,False,True,False,False,False,True,False
+678,1,3,"Turja, Miss. Anna Sofia",18.0,0,0,4138,9.8417,,True,False,False,False,False,True,False
+681,0,3,"Peters, Miss. Katie",29.69911764705882,0,0,330935,8.1375,,True,False,False,False,True,False,False
+683,0,3,"Olsvigen, Mr. Thor Anderson",20.0,0,0,6563,9.225,,False,True,False,False,False,True,False
+688,0,3,"Dakic, Mr. Branko",19.0,0,0,349228,10.1708,,False,True,False,False,False,True,False
+689,0,3,"Fischer, Mr. Eberhard Thelander",18.0,0,0,350036,7.7958,,False,True,False,False,False,True,False
+691,1,1,"Dick, Mr. Albert Adrian",31.0,1,0,17474,57.0,B20,False,True,False,False,False,True,False
+693,1,3,"Lam, Mr. Ali",29.69911764705882,0,0,1601,56.4958,,False,True,False,False,False,True,False
+694,0,3,"Saad, Mr. Khalil",25.0,0,0,2672,7.225,,False,True,False,True,False,False,False
+696,0,2,"Chapman, Mr. Charles Henry",52.0,0,0,248731,13.5,,False,True,False,False,False,True,False
+697,0,3,"Kelly, Mr. James",44.0,0,0,363592,8.05,,False,True,False,False,False,True,False
+698,1,3,"Mullens, Miss. Katherine ""Katie""",29.69911764705882,0,0,35852,7.7333,,True,False,False,False,True,False,False
+700,0,3,"Humblen, Mr. Adolf Mathias Nicolai Olsen",42.0,0,0,348121,7.65,F G63,False,True,False,False,False,True,False
+702,1,1,"Silverthorne, Mr. Spencer Victor",35.0,0,0,PC 17475,26.2875,E24,False,True,False,False,False,True,False
+704,0,3,"Gallagher, Mr. Martin",25.0,0,0,36864,7.7417,,False,True,False,False,True,False,False
+705,0,3,"Hansen, Mr. Henrik Juul",26.0,1,0,350025,7.8542,,False,True,False,False,False,True,False
+706,0,2,"Morley, Mr. Henry Samuel (""Mr Henry Marshall"")",39.0,0,0,250655,26.0,,False,True,False,False,False,True,False
+707,1,2,"Kelly, Mrs. Florence ""Fannie""",45.0,0,0,223596,13.5,,True,False,False,False,False,True,False
+708,1,1,"Calderhead, Mr. Edward Pennington",42.0,0,0,PC 17476,26.2875,E24,False,True,False,False,False,True,False
+711,1,1,"Mayne, Mlle. Berthe Antonine (""Mrs de Villiers"")",24.0,0,0,PC 17482,49.5042,C90,True,False,False,True,False,False,False
+712,0,1,"Klaber, Mr. Herman",29.69911764705882,0,0,113028,26.55,C124,False,True,False,False,False,True,False
+713,1,1,"Taylor, Mr. Elmer Zebley",48.0,1,0,19996,52.0,C126,False,True,False,False,False,True,False
+714,0,3,"Larsson, Mr. August Viktor",29.0,0,0,7545,9.4833,,False,True,False,False,False,True,False
+715,0,2,"Greenberg, Mr. Samuel",52.0,0,0,250647,13.0,,False,True,False,False,False,True,False
+716,0,3,"Soholt, Mr. Peter Andreas Lauritz Andersen",19.0,0,0,348124,7.65,F G73,False,True,False,False,False,True,False
+718,1,2,"Troutt, Miss. Edwina Celia ""Winnie""",27.0,0,0,34218,10.5,E101,True,False,False,False,False,True,False
+719,0,3,"McEvoy, Mr. Michael",29.69911764705882,0,0,36568,15.5,,False,True,False,False,True,False,False
+720,0,3,"Johnson, Mr. Malkolm Joackim",33.0,0,0,347062,7.775,,False,True,False,False,False,True,False
+722,0,3,"Jensen, Mr. Svend Lauritz",17.0,1,0,350048,7.0542,,False,True,False,False,False,True,False
+723,0,2,"Gillespie, Mr. William Henry",34.0,0,0,12233,13.0,,False,True,False,False,False,True,False
+724,0,2,"Hodges, Mr. Henry Price",50.0,0,0,250643,13.0,,False,True,False,False,False,True,False
+725,1,1,"Chambers, Mr. Norman Campbell",27.0,1,0,113806,53.1,E8,False,True,False,False,False,True,False
+726,0,3,"Oreskovic, Mr. Luka",20.0,0,0,315094,8.6625,,False,True,False,False,False,True,False
+728,1,3,"Mannion, Miss. Margareth",29.69911764705882,0,0,36866,7.7375,,True,False,False,False,True,False,False
+729,0,2,"Bryhl, Mr. Kurt Arnold Gottfrid",25.0,1,0,236853,26.0,,False,True,False,False,False,True,False
+730,0,3,"Ilmakangas, Miss. Pieta Sofia",25.0,1,0,STON/O2. 3101271,7.925,,True,False,False,False,False,True,False
+732,0,3,"Hassan, Mr. Houssein G N",11.0,0,0,2699,18.7875,,False,True,False,True,False,False,False
+733,0,2,"Knight, Mr. Robert J",29.69911764705882,0,0,239855,0.0,,False,True,False,False,False,True,False
+734,0,2,"Berriman, Mr. William John",23.0,0,0,28425,13.0,,False,True,False,False,False,True,False
+735,0,2,"Troupiansky, Mr. Moses Aaron",23.0,0,0,233639,13.0,,False,True,False,False,False,True,False
+736,0,3,"Williams, Mr. Leslie",28.5,0,0,54636,16.1,,False,True,False,False,False,True,False
+739,0,3,"Ivanoff, Mr. Kanio",29.69911764705882,0,0,349201,7.8958,,False,True,False,False,False,True,False
+740,0,3,"Nankoff, Mr. Minko",29.69911764705882,0,0,349218,7.8958,,False,True,False,False,False,True,False
+741,1,1,"Hawksford, Mr. Walter James",29.69911764705882,0,0,16988,30.0,D45,False,True,False,False,False,True,False
+744,0,3,"McNamee, Mr. Neal",24.0,1,0,376566,16.1,,False,True,False,False,False,True,False
+745,1,3,"Stranden, Mr. Juho",31.0,0,0,STON/O 2. 3101288,7.925,,False,True,False,False,False,True,False
+748,1,2,"Sinkkonen, Miss. Anna",30.0,0,0,250648,13.0,,True,False,False,False,False,True,False
+749,0,1,"Marvin, Mr. Daniel Warner",19.0,1,0,113773,53.1,D30,False,True,False,False,False,True,False
+750,0,3,"Connaghton, Mr. Michael",31.0,0,0,335097,7.75,,False,True,False,False,True,False,False
+753,0,3,"Vande Velde, Mr. Johannes Joseph",33.0,0,0,345780,9.5,,False,True,False,False,False,True,False
+754,0,3,"Jonkoff, Mr. Lalio",23.0,0,0,349204,7.8958,,False,True,False,False,False,True,False
+757,0,3,"Carlsson, Mr. August Sigfrid",28.0,0,0,350042,7.7958,,False,True,False,False,False,True,False
+758,0,2,"Bailey, Mr. Percy Andrew",18.0,0,0,29108,11.5,,False,True,False,False,False,True,False
+759,0,3,"Theobald, Mr. Thomas Leonard",34.0,0,0,363294,8.05,,False,True,False,False,False,True,False
+761,0,3,"Garfirth, Mr. John",29.69911764705882,0,0,358585,14.5,,False,True,False,False,False,True,False
+762,0,3,"Nirva, Mr. Iisakki Antino Aijo",41.0,0,0,SOTON/O2 3101272,7.125,,False,True,False,False,False,True,False
+763,1,3,"Barah, Mr. Hanna Assi",20.0,0,0,2663,7.2292,,False,True,False,True,False,False,False
+765,0,3,"Eklund, Mr. Hans Linus",16.0,0,0,347074,7.775,,False,True,False,False,False,True,False
+767,0,1,"Brewe, Dr. Arthur Jackson",29.69911764705882,0,0,112379,39.6,,False,True,False,True,False,False,False
+768,0,3,"Mangan, Miss. Mary",30.5,0,0,364850,7.75,,True,False,False,False,True,False,False
+769,0,3,"Moran, Mr. Daniel J",29.69911764705882,1,0,371110,24.15,,False,True,False,False,True,False,False
+770,0,3,"Gronnestad, Mr. Daniel Danielsen",32.0,0,0,8471,8.3625,,False,True,False,False,False,True,False
+771,0,3,"Lievens, Mr. Rene Aime",24.0,0,0,345781,9.5,,False,True,False,False,False,True,False
+772,0,3,"Jensen, Mr. Niels Peder",48.0,0,0,350047,7.8542,,False,True,False,False,False,True,False
+774,0,3,"Elias, Mr. Dibo",29.69911764705882,0,0,2674,7.225,,False,True,False,True,False,False,False
+776,0,3,"Myhrman, Mr. Pehr Fabian Oliver Malkolm",18.0,0,0,347078,7.75,,False,True,False,False,False,True,False
+777,0,3,"Tobin, Mr. Roger",29.69911764705882,0,0,383121,7.75,F38,False,True,False,False,True,False,False
+778,1,3,"Emanuel, Miss. Virginia Ethel",5.0,0,0,364516,12.475,,True,False,False,False,False,True,False
+779,0,3,"Kilgannon, Mr. Thomas J",29.69911764705882,0,0,36865,7.7375,,False,True,False,False,True,False,False
+781,1,3,"Ayoub, Miss. Banoura",13.0,0,0,2687,7.2292,,True,False,False,True,False,False,False
+782,1,1,"Dick, Mrs. Albert Adrian (Vera Gillespie)",17.0,1,0,17474,57.0,B20,True,False,False,False,False,True,False
+783,0,1,"Long, Mr. Milton Clyde",29.0,0,0,113501,30.0,D6,False,True,False,False,False,True,False
+785,0,3,"Ali, Mr. William",25.0,0,0,SOTON/O.Q. 3101312,7.05,,False,True,False,False,False,True,False
+786,0,3,"Harmer, Mr. Abraham (David Lishin)",25.0,0,0,374887,7.25,,False,True,False,False,False,True,False
+787,1,3,"Sjoblom, Miss. Anna Sofia",18.0,0,0,3101265,7.4958,,True,False,False,False,False,True,False
+791,0,3,"Keane, Mr. Andrew ""Andy""",29.69911764705882,0,0,12460,7.75,,False,True,False,False,True,False,False
+792,0,2,"Gaskell, Mr. Alfred",16.0,0,0,239865,26.0,,False,True,False,False,False,True,False
+794,0,1,"Hoyt, Mr. William Fisher",29.69911764705882,0,0,PC 17600,30.6958,,False,True,False,True,False,False,False
+795,0,3,"Dantcheff, Mr. Ristiu",25.0,0,0,349203,7.8958,,False,True,False,False,False,True,False
+796,0,2,"Otter, Mr. Richard",39.0,0,0,28213,13.0,,False,True,False,False,False,True,False
+797,1,1,"Leader, Dr. Alice (Farnham)",49.0,0,0,17465,25.9292,D17,True,False,False,False,False,True,False
+798,1,3,"Osman, Mrs. Mara",31.0,0,0,349244,8.6833,,True,False,False,False,False,True,False
+799,0,3,"Ibrahim Shawah, Mr. Yousseff",30.0,0,0,2685,7.2292,,False,True,False,True,False,False,False
+801,0,2,"Ponesell, Mr. Martin",34.0,0,0,250647,13.0,,False,True,False,False,False,True,False
+805,1,3,"Hedman, Mr. Oskar Arvid",27.0,0,0,347089,6.975,,False,True,False,False,False,True,False
+806,0,3,"Johansson, Mr. Karl Johan",31.0,0,0,347063,7.775,,False,True,False,False,False,True,False
+807,0,1,"Andrews, Mr. Thomas Jr",39.0,0,0,112050,0.0,A36,False,True,False,False,False,True,False
+808,0,3,"Pettersson, Miss. Ellen Natalia",18.0,0,0,347087,7.775,,True,False,False,False,False,True,False
+809,0,2,"Meyer, Mr. August",39.0,0,0,248723,13.0,,False,True,False,False,False,True,False
+810,1,1,"Chambers, Mrs. Norman Campbell (Bertha Griggs)",33.0,1,0,113806,53.1,E8,True,False,False,False,False,True,False
+811,0,3,"Alexander, Mr. William",26.0,0,0,3474,7.8875,,False,True,False,False,False,True,False
+812,0,3,"Lester, Mr. James",39.0,0,0,A/4 48871,24.15,,False,True,False,False,False,True,False
+813,0,2,"Slemen, Mr. Richard James",35.0,0,0,28206,10.5,,False,True,False,False,False,True,False
+815,0,3,"Tomlin, Mr. Ernest Portage",30.5,0,0,364499,8.05,,False,True,False,False,False,True,False
+816,0,1,"Fry, Mr. Richard",29.69911764705882,0,0,112058,0.0,B102,False,True,False,False,False,True,False
+817,0,3,"Heininen, Miss. Wendla Maria",23.0,0,0,STON/O2. 3101290,7.925,,True,False,False,False,False,True,False
+819,0,3,"Holm, Mr. John Fredrik Alexander",43.0,0,0,C 7075,6.45,,False,True,False,False,False,True,False
+822,1,3,"Lulic, Mr. Nikola",27.0,0,0,315098,8.6625,,False,True,False,False,False,True,False
+823,0,1,"Reuchlin, Jonkheer. John George",38.0,0,0,19972,0.0,,False,True,False,False,False,True,False
+826,0,3,"Flynn, Mr. John",29.69911764705882,0,0,368323,6.95,,False,True,False,False,True,False,False
+827,0,3,"Lam, Mr. Len",29.69911764705882,0,0,1601,56.4958,,False,True,False,False,False,True,False
+829,1,3,"McCormack, Mr. Thomas Joseph",29.69911764705882,0,0,367228,7.75,,False,True,False,False,True,False,False
+831,1,3,"Yasbeck, Mrs. Antoni (Selini Alexander)",15.0,1,0,2659,14.4542,,True,False,False,True,False,False,False
+833,0,3,"Saad, Mr. Amin",29.69911764705882,0,0,2671,7.2292,,False,True,False,True,False,False,False
+834,0,3,"Augustsson, Mr. Albert",23.0,0,0,347468,7.8542,,False,True,False,False,False,True,False
+835,0,3,"Allum, Mr. Owen George",18.0,0,0,2223,8.3,,False,True,False,False,False,True,False
+837,0,3,"Pasic, Mr. Jakob",21.0,0,0,315097,8.6625,,False,True,False,False,False,True,False
+838,0,3,"Sirota, Mr. Maurice",29.69911764705882,0,0,392092,8.05,,False,True,False,False,False,True,False
+839,1,3,"Chip, Mr. Chang",32.0,0,0,1601,56.4958,,False,True,False,False,False,True,False
+840,1,1,"Marechal, Mr. Pierre",29.69911764705882,0,0,11774,29.7,C47,False,True,False,True,False,False,False
+841,0,3,"Alhomaki, Mr. Ilmari Rudolf",20.0,0,0,SOTON/O2 3101287,7.925,,False,True,False,False,False,True,False
+842,0,2,"Mudd, Mr. Thomas Charles",16.0,0,0,S.O./P.P. 3,10.5,,False,True,False,False,False,True,False
+843,1,1,"Serepeca, Miss. Augusta",30.0,0,0,113798,31.0,,True,False,False,True,False,False,False
+844,0,3,"Lemberopolous, Mr. Peter L",34.5,0,0,2683,6.4375,,False,True,False,True,False,False,False
+845,0,3,"Culumovic, Mr. Jeso",17.0,0,0,315090,8.6625,,False,True,False,False,False,True,False
+846,0,3,"Abbing, Mr. Anthony",42.0,0,0,C.A. 5547,7.55,,False,True,False,False,False,True,False
+848,0,3,"Markoff, Mr. Marin",35.0,0,0,349213,7.8958,,False,True,False,True,False,False,False
+855,0,2,"Carter, Mrs. Ernest Courtenay (Lilian Hughes)",44.0,1,0,244252,26.0,,True,False,False,False,False,True,False
+858,1,1,"Daly, Mr. Peter Denis ",51.0,0,0,113055,26.55,E17,False,True,False,False,False,True,False
+860,0,3,"Razi, Mr. Raihed",29.69911764705882,0,0,2629,7.2292,,False,True,False,True,False,False,False
+861,0,3,"Hansen, Mr. Claus Peter",41.0,2,0,350026,14.1083,,False,True,False,False,False,True,False
+862,0,2,"Giles, Mr. Frederick Edward",21.0,1,0,28134,11.5,,False,True,False,False,False,True,False
+863,1,1,"Swift, Mrs. Frederick Joel (Margaret Welles Barron)",48.0,0,0,17466,25.9292,D17,True,False,False,False,False,True,False
+865,0,2,"Gill, Mr. John William",24.0,0,0,233866,13.0,,False,True,False,False,False,True,False
+866,1,2,"Bystrom, Mrs. (Karolina)",42.0,0,0,236852,13.0,,True,False,False,False,False,True,False
+867,1,2,"Duran y More, Miss. Asuncion",27.0,1,0,SC/PARIS 2149,13.8583,,True,False,False,True,False,False,False
+868,0,1,"Roebling, Mr. Washington Augustus II",31.0,0,0,PC 17590,50.4958,A24,False,True,False,False,False,True,False
+869,0,3,"van Melkebeke, Mr. Philemon",29.69911764705882,0,0,345777,9.5,,False,True,False,False,False,True,False
+871,0,3,"Balkic, Mr. Cerin",26.0,0,0,349248,7.8958,,False,True,False,False,False,True,False
+873,0,1,"Carlsson, Mr. Frans Olof",33.0,0,0,695,5.0,B51 B53 B55,False,True,False,False,False,True,False
+874,0,3,"Vander Cruyssen, Mr. Victor",47.0,0,0,345765,9.0,,False,True,False,False,False,True,False
+875,1,2,"Abelson, Mrs. Samuel (Hannah Wizosky)",28.0,1,0,P/PP 3381,24.0,,True,False,False,True,False,False,False
+876,1,3,"Najib, Miss. Adele Kiamie ""Jane""",15.0,0,0,2667,7.225,,True,False,False,True,False,False,False
+877,0,3,"Gustafsson, Mr. Alfred Ossian",20.0,0,0,7534,9.8458,,False,True,False,False,False,True,False
+878,0,3,"Petroff, Mr. Nedelio",19.0,0,0,349212,7.8958,,False,True,False,False,False,True,False
+879,0,3,"Laleff, Mr. Kristo",29.69911764705882,0,0,349217,7.8958,,False,True,False,False,False,True,False
+882,0,3,"Markun, Mr. Johann",33.0,0,0,349257,7.8958,,False,True,False,False,False,True,False
+883,0,3,"Dahlberg, Miss. Gerda Ulrika",22.0,0,0,7552,10.5167,,True,False,False,False,False,True,False
+884,0,2,"Banfield, Mr. Frederick James",28.0,0,0,C.A./SOTON 34068,10.5,,False,True,False,False,False,True,False
+885,0,3,"Sutehall, Mr. Henry Jr",25.0,0,0,SOTON/OQ 392076,7.05,,False,True,False,False,False,True,False
+887,0,2,"Montvila, Rev. Juozas",27.0,0,0,211536,13.0,,False,True,False,False,False,True,False
+888,1,1,"Graham, Miss. Margaret Edith",19.0,0,0,112053,30.0,B42,True,False,False,False,False,True,False
+890,1,1,"Behr, Mr. Karl Howell",26.0,0,0,111369,30.0,C148,False,True,False,True,False,False,False
+891,0,3,"Dooley, Mr. Patrick",32.0,0,0,370376,7.75,,False,True,False,False,True,False,False
